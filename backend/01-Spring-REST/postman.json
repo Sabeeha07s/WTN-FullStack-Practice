@@ -1,0 +1,87 @@
+{
+  "info": {
+    "name": "01-Spring-REST",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:8080"
+    }
+  ],
+  "item": [
+    {
+      "name": "Create",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/students",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"studentName\": \"Asha\", \"email\": \"asha@example.com\", \"department\": \"CSE\", \"marks\": 82}"
+        }
+      }
+    },
+    {
+      "name": "List",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/students",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Get",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/students/1",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Update",
+      "request": {
+        "method": "PUT",
+        "url": "{{baseUrl}}/students/1",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"studentName\": \"Asha\", \"email\": \"asha@example.com\", \"department\": \"CSE\", \"marks\": 82}"
+        }
+      }
+    },
+    {
+      "name": "Delete",
+      "request": {
+        "method": "DELETE",
+        "url": "{{baseUrl}}/students/1",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ]
+      }
+    }
+  ]
+}

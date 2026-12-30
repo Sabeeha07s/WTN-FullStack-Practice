@@ -1,0 +1,5 @@
+import React,{createContext,useContext,useState} from "react";import {Routes,Route,Link,Navigate,Outlet} from "react-router-dom";import {StudentList} from "../15-Components-JSX/Lab";
+const AuthContext=createContext(null);
+function Protected(){return useContext(AuthContext).user?<Outlet/>:<Navigate to="/20-Context-Router/home" replace/>}
+function Home(){const {user,setUser}=useContext(AuthContext);return <><p>{user?"Signed in as "+user:"Not signed in"}</p><button onClick={()=>setUser(user?null:"Demo student")}>{user?"Logout":"Login"}</button></>}
+export default function Lab(){const [user,setUser]=useState(null);return <AuthContext.Provider value={{user,setUser}}><h2>Context and Router</h2><nav>{["home","student","courses","about"].map(n=><Link key={n} to={n}>{n}</Link>)}</nav><Routes><Route index element={<Home/>}/><Route path="home" element={<Home/>}/><Route element={<Protected/>}><Route path="student" element={<StudentList/>}/></Route><Route path="courses" element={<p>Java and DBMS</p>}/><Route path="about" element={<p>Student Management System</p>}/></Routes></AuthContext.Provider>}

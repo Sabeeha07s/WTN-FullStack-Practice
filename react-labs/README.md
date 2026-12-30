@@ -1,0 +1,2 @@
+# React labs 14–22
+Node 20+, npm. `npm install`, `npm run dev`, open http://localhost:5173. All nine exercises have their own source directory and sidebar route. `npm run build` produces dist/. Lab 21 HTTP example: `node node-server/server.mjs` then http://localhost:3001/students, /stream and /file. Lab 22 requires the Spring student-management backend on port 8080 (Vite proxies /api). No fake API data is substituted for that lab.

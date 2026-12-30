@@ -1,0 +1,2 @@
+# Angular labs 23–32
+Use Node 20 LTS or 22 LTS and npm. `npm install`, `npm start`, open http://localhost:4200. The ten lab groups have separate source folders under src/app. Run `npm run typescript` for the TypeScript console exercise and `npm run build` for production compilation. Labs 29–32 call the real Spring REST backend: run backend/student-management on 8080 first. Angular CLI proxy forwards /api to the backend. Use its MySQL profile for database-backed demonstration.

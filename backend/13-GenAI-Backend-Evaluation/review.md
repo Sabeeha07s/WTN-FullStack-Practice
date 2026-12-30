@@ -1,0 +1,5 @@
+# GenAI-assisted review
+Prompt: Generate test cases for a Student REST API. Suggested: create valid record (201), missing name (400), out-of-range marks (400), missing record (404), duplicate email (409), update and delete. StudentApiTest and StudentServiceTest cover key cases; duplicate and update/delete HTTP cases can be run with Postman.
+Prompt: Explain DataIntegrityViolationException. Check constraint name, SQL schema, duplicate email and foreign keys; verify sanitized exception response.
+SQL examples for MySQL studentdb: SELECT * FROM student WHERE department='CSE'; SELECT department,AVG(marks) FROM student GROUP BY department; SELECT * FROM student WHERE marks>75 ORDER BY marks DESC. These are standard SQL; verification requires MySQL.
+Review: validate request bodies, avoid leaking exception internals, use transactions, enforce uniqueness at DB level, add an outbox for reliable event publication. The lab implements validation and service exceptions; the outbox is a future production improvement.

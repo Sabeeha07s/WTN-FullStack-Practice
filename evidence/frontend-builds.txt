@@ -1,0 +1,38 @@
+React production build
+> react-labs@1.0.0 build
+> vite build
+
+vite v5.4.21 building for production...
+transforming...
+✓ 44 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   0.37 kB │ gzip:  0.27 kB
+dist/assets/index-CKl6AnCB.css    1.06 kB │ gzip:  0.54 kB
+dist/assets/index-BBqDC6Lq.js   176.80 kB │ gzip: 57.35 kB
+✓ built in 1.48s
+
+Angular production build and TypeScript run
+> angular-student-labs@1.0.0 typescript
+> tsc -p tsconfig.exercise.json && node out-ts/01-typescript.js
+
+1 Asha CSE 85 Pass
+2 Ravi ECE 39 Fail
+Average 62 Total 124
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> angular-student-labs@1.0.0 build
+> ng build
+
+❯ Building...
+✔ Building...
+Initial chunk files | Names         |  Raw size | Estimated transfer size
+main.js             | main          | 783.13 kB |               168.11 kB
+styles.css          | styles        |  90.20 kB |                 8.36 kB
+polyfills.js        | polyfills     |  34.52 kB |                11.28 kB
+
+                    | Initial total | 907.85 kB |               187.75 kB
+
+Application bundle generation complete. [21.067 seconds]
+
+

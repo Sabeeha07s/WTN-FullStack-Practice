@@ -1,0 +1,4 @@
+interface Printable { display():string; }
+class Person {constructor(public name:string){}}
+class Student extends Person implements Printable {constructor(public studentId:number,name:string,public department:string,public marks:number){super(name)}display():string{return this.studentId+" "+this.name+" "+this.department+" "+this.marks}}
+const students:Student[]=[new Student(1,"Asha","CSE",85),new Student(2,"Ravi","ECE",39)];let total:number=0;const passMark:number=40;for(const s of students){total+=s.marks;console.log(s.display(),s.marks>=passMark?"Pass":"Fail")}function average(values:number[]):number{return values.reduce((a,b)=>a+b,0)/values.length}console.log("Average",average(students.map(s=>s.marks)),"Total",total);

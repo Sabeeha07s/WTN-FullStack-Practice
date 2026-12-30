@@ -1,0 +1,18 @@
+Rendered 14-React-Setup
+Rendered 15-Components-JSX
+Rendered 16-Props-State
+Rendered 17-Events-Refs-Lifecycle
+Rendered 18-Forms
+Rendered 19-HOC-Render-Props
+Rendered 20-Context-Router
+Rendered 21-Routing-Node
+Rendered 23-TypeScript
+Rendered 24-Angular-CLI
+Rendered 25-Data-Binding
+Rendered 26-Directives-Pipes
+Rendered 27-Component-Communication
+Rendered 28-Lifecycle
+Rendered 31-Angular-Forms
+React counter interaction PASS
+Angular binding interaction PASS
+Capstone login view rendered

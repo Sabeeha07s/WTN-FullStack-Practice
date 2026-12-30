@@ -1,0 +1,4 @@
+import React from "react";import {Routes,Route,Link,Outlet,useParams} from "react-router-dom";import {students} from "../data";
+function Layout(){return <><nav>{students.map(s=><Link key={s.studentId} to={String(s.studentId)}>{s.studentName}</Link>)}</nav><Outlet/></>}
+function Details(){const {id}=useParams();const s=students.find(x=>x.studentId===Number(id));return <pre>{s?JSON.stringify(s,null,2):"Student not found"}</pre>}
+export default function Lab(){return <><h2>Nested and dynamic routing</h2><Routes><Route path="students" element={<Layout/>}><Route index element={<p>Choose a student.</p>}/><Route path=":id" element={<Details/>}/></Route><Route index element={<Link to="students">Open nested student routes</Link>}/></Routes><p>Run node node-server/server.mjs for the separate Node HTTP /students JSON endpoint.</p></>}

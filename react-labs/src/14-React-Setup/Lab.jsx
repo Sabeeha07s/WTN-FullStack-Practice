@@ -1,0 +1,3 @@
+import React from "react"; import {students} from "../data";
+function Welcome({student}){return <section><h2>Welcome, {student.studentName}</h2><p>Student ID: {student.studentId} • {student.department}</p></section>}
+export default function Lab(){return <><h2>React setup and JSX</h2><Welcome student={students[0]}/><p>Vite entry: main.jsx → App.jsx → Welcome. Dependencies and scripts are in package.json; public/ contains static assets.</p></>}

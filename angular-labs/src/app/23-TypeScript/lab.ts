@@ -1,0 +1,2 @@
+import {Component} from '@angular/core';
+@Component({standalone:true,template:`<h2>TypeScript fundamentals</h2><p>Run npm run typescript to execute variables, arrays, loops, conditions, functions, inheritance and an interface in exercises/01-typescript.ts.</p><pre>{{output}}</pre>`})export class Lab{output='1 Asha CSE 85 Pass\n2 Ravi ECE 39 Fail\nAverage 62 Total 124';}
